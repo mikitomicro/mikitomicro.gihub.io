@@ -131,6 +131,12 @@ aqui cosas que quiero decirte:
 si no es mucho pedir me gustaria que respondas algunas de las preguntas pero si me tengo que poner exigente todas xd hasta el 27/10/25
 siento que no me dices la verdad y lo que sientes y solo quieres hacer lo 'bueno'yo hago caso a mi corazón y 10% a mi cabeza.
       </p>
+      <div class="pregunta">
+        <h2>¿Quieres responderme con sinceridad? 💭</h2>
+        <button onclick="respuesta('Sí, claro 💖')">Sí</button>
+        <button onclick="respuesta('No por ahora 🙁')">No</button>
+        <p id="resultado"></p>
+      </div>
     </div>
 
     <div class="imagenes">
@@ -154,5 +160,11 @@ siento que no me dices la verdad y lo que sientes y solo quieres hacer lo 'bueno
   <footer>
     © 11 - Diseñado por mikito
   </footer>
+<script>
+    function respuesta(opcion) {
+      document.getElementById("resultado").innerText = "Elegiste: " + opcion;
+    }
+  </script>
 </body>
-</html>
+</html>  
+
